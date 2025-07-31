@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.6.xsd">
+
+    <changeSet id="20250731-02-init-users" author="Vitaly Kutsenko">
+        <insert tableName="users">
+            <column name="first_name">Администратор</column>
+            <column name="login">admin</column>
+            <column name="password">21232f297a57a5a743894a0e4a801fc3</column>
+            <column name="active">true</column>
+        </insert>
+
+        <insert tableName="users">
+            <column name="first_name">Первый</column>
+            <column name="last_name">Игрок</column>
+            <column name="login">player1</column>
+            <column name="password">21232f297a57a5a743894a0e4a801fc3</column>
+            <column name="active">true</column>
+            <column name="birth_date">2000-01-01</column>
+        </insert>
+
+        <insert tableName="users">
+            <column name="first_name">Второй</column>
+            <column name="last_name">Игрок</column>
+            <column name="login">player2</column>
+            <column name="password">21232f297a57a5a743894a0e4a801fc3</column>
+            <column name="active">true</column>
+            <column name="birth_date">1999-01-01</column>
+        </insert>
+    </changeSet>
+
+</databaseChangeLog>

@@ -8,7 +8,6 @@ import lombok.NoArgsConstructor;
 import lombok.extern.jackson.Jacksonized;
 
 import java.time.LocalDate;
-import java.time.LocalDateTime;
 
 @Data
 @AllArgsConstructor
@@ -16,14 +15,18 @@ import java.time.LocalDateTime;
 @Builder
 @Jacksonized
 public class User {
-    @Schema(name = "Идентификатор", defaultValue = "null")
+    @Schema(description = "Идентификатор", defaultValue = "null")
     private Long id;
-    @Schema(name = "Фамилия", defaultValue = "Тестов")
+    @Schema(description = "Фамилия", defaultValue = "Тестов")
     private String firstName;
-    @Schema(name = "Имя", defaultValue = "Тест")
+    @Schema(description = "Имя", defaultValue = "Тест")
     private String lastName;
-    @Schema(name = "Признак активности", defaultValue = "false")
+    @Schema(description = "Признак активности", defaultValue = "false")
     private boolean active;
-    @Schema(name = "Дата рождения")
+    @Schema(description = "Дата рождения")
     private LocalDate birthDate;
+    @Schema(description = "Имя пользователя", defaultValue = "username")
+    private String login;
+    @Schema(description = "Пароль пользователя", defaultValue = "password")
+    private String password;
 }
