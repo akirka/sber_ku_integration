@@ -9,6 +9,7 @@ import ru.itvitality.sber.ku.intr.users.service.UserService;
 
 import java.util.List;
 import java.util.Optional;
+import java.util.stream.Collectors;
 
 @Service
 @RequiredArgsConstructor
@@ -25,7 +26,7 @@ public class UserServiceImpl implements UserService {
     public List<User> list() {
         return userRepository.findAll()
                 .stream().map(this::mapToUser)
-                .toList();
+                .collect(Collectors.toList());
     }
 
     private User mapToUser(UserEntity userEntity) {
