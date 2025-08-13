@@ -2,12 +2,12 @@ spring:
   application:
     name: sample-users-app
   datasource:
-    driver-class-name: ${DB_DRIVER}
-    url: ${DB_URL}
-    username: ${DB_USER}
-    password: ${DB_PASS}
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://192.168.99.100:5432/postgres?prepareThreshold=0
+    username: postgres
+    password: postgres
     hikari:
-      schema: ${DB_SCHEMA}
+      schema: users
 
 logging:
   level:
